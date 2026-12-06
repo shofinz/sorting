@@ -39,4 +39,5 @@ int main() {
   printf("\nWaktu Pengurutan: %.6f detik\n", waktu);
   printf("Penggunaan memori: %ld KB\n", memori.ru_maxrss);
   return 0;
+
 }
